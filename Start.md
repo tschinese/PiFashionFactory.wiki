@@ -12,15 +12,15 @@ Um effektiv in einem Team arbeiten zu können, arbeiten wir mit GITHub.
 [Regeln in GIT](https://github.com/tschinese/PiFashionFactory/wiki/Regeln in GIT)
 
 ## Arbeit
-### [Sprint 1](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 1)
-[Infos](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 1)
-### Sprint 2
+1. [Sprint 1](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 1)
 
-### Sprint 3
+1. Sprint 2
 
-### Sprint 4
+1. Sprint 3
 
-### Sprint 5
+1. Sprint 4
 
-### Sprint 6
+1. Sprint 5
+
+1. Sprint 6
 
