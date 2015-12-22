@@ -1,1 +1,1 @@
-Welcome to the PiFashionFactory wiki!
+[START](https://github.com/tschinese/PiFashionFactory/wiki/Start)
