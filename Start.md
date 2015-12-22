@@ -1,5 +1,4 @@
-Projekt der Wirtschaftsinformatik
-
+# Projekt der Wirtschaftsinformatik
 
 Im Rahmen unseres Studiums der Wirtschaftsinformatik an der Hochschule Ulm müssen wir im fünften Semester die Vorlesung "Projekt der Wirtschaftsinformatik" absolvieren. Ziel dieses Projekts ist es, mittels SCRUM (einem agilem Verfahren des Software Engineerings), die erlernten Fähigkeiten aus den vorgehenden Semestern anzuwenden und praxisnah vertiefen zu können.
 
