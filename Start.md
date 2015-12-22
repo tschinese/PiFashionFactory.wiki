@@ -7,7 +7,16 @@ Als Projektthema erarbeiten wir einen Onlineshop für das imaginäre Portal "PIF
 
 Um effektiv in einem Team arbeiten zu können, arbeiten wir mit GITHub.
 
-Viele Grüße
+## Arbeit
+### Sprint 1
+[Infos](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 1)
+### Sprint 2
 
-Tschinese 
-SCRUM MASTER
+### Sprint 3
+
+### Sprint 4
+
+### Sprint 5
+
+### Sprint 6
+
