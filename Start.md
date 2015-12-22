@@ -7,14 +7,8 @@ Als Projektthema erarbeiten wir einen Onlineshop für das imaginäre Portal "PIF
 
 Um effektiv in einem Team arbeiten zu können, arbeiten wir mit GITHub.
 
-## Regeln
 
-[Regeln in GIT](https://github.com/tschinese/PiFashionFactory/wiki/Regeln in GIT)
+Viele Grüße
 
-## Arbeit
-1. [Sprint 1](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 1)
-1. [Sprint 2](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 2)
-1. [Sprint 3](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 3)
-1. [Sprint 4](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 4)
-1. [Sprint 5](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 5)
-1. [Sprint 6](https://github.com/tschinese/PiFashionFactory/wiki/Sprint 6)
+Tschinese 
+SCRUM MASTER
